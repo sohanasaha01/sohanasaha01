@@ -31,6 +31,20 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+### 💻 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[I.R.I.S.](https://github.com/sohanasaha01/I.R.I.S.)** | Group project building a real-time computer vision surveillance pipeline with object tracking, geofencing, and alerts | Python · OpenCV · PyTorch · YOLOv11 |
+| **[AgriRecommend](https://github.com/sohanasaha01/AgriRecommend)** | Machine learning crop recommendation web application built and deployed with a Random Forest model | Python · Flask · Scikit-learn · Pandas |
+| **[MARL-MDS](https://github.com/sohanasaha01/MARL-MDS)** | Reinforcement learning–optimized multi-document news summarization system using a multi-agent architecture | Python · PyTorch · Hugging Face Transformers · NLP · Reinforcement Learning · NewsSumm Dataset |
+
+<p align="center">
+  <a href="https://github.com/sohanasaha01?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-00A8E8?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories" />
+  </a>
+</p>
+
 ### 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sohanasaha01&show_icons=true&theme=dark" alt="GitHub Stats" />
