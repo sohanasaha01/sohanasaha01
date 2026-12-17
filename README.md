@@ -41,6 +41,20 @@
   </a>
 </p>
 
+### 💼 Experience
+
+- **Suvidha Foundation (Suvidha Mahila Mandal) — AI/ML Research Intern**  
+  Building **MARL-MDS**, a 3-agent reinforcement learning model for multi-document news summarization on the 317K-article **NewsSumm** dataset, benchmarking against PEGASUS, BART, T5, PRIMERA, LED, and BigBird-Pegasus using Python, PyTorch, and Hugging Face Transformers.
+
+- **InAmigos Foundation (IAF) — Data Analyst Intern**  
+  Researched and compiled structured datasets on 10 Indian NGOs across education, animal welfare, women empowerment, healthcare, and environmental conservation.
+
+- **Microsoft Elevate Internship (AICTE)**  
+  Worked with Microsoft Azure, Azure Static Web Apps, Cosmos DB (NoSQL), and Custom Vision; deployed **AgriRecommend**, an end-to-end ML crop recommendation web app.
+
+- **Deloitte Australia — Data Analytics Virtual Internship (Forage)**  
+  Performed exploratory data analysis, data cleaning, and visualization using SQL, Python, Tableau, and Microsoft Excel.
+  
 ### 💻 Featured Projects
 
 | Project | Description | Stack |
