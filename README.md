@@ -34,10 +34,10 @@
 ### 🏅 Certifications & Badges
 <p align="left">
   <a href="https://academy.claude.com/verify/04395623bd0317eedb774adc4f21a5b5" target="_blank">
-    <img src="C:\Users\Sohana Saha\Pictures\Claude_Badge.png" alt="Badge 1" height="120" />
+    <img src="C:\Users\Sohana Saha\Pictures\Claude_Badge.png" alt="Claude_Badge" height="120" />
   </a>
   <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=97FF4E4E2C283CAF4401A0AF6DD8B3640DF5669702DFF21583737F675A5FDD05" target="_blank">
-    <img src="C:\Users\Sohana Saha\Pictures\Oracle_Badge.png" alt="Badge 2" height="120" />
+    <img src="C:\Users\Sohana Saha\Pictures\Oracle_Badge.png" alt="Oracle_Badge" height="120" />
   </a>
 </p>
 
