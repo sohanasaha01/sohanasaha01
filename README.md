@@ -33,6 +33,7 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohanasaha01&show_icons=true&theme=dark" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanasaha01&layout=compact&theme=dark" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sohanasaha01&show_icons=true&theme=dark" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=sohanasaha01&theme=dark&timezone=Asia/Kolkata" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanasaha01&layout=compact&theme=dark" alt="Top Languages" />
 </p>
