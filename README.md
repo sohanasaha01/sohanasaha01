@@ -66,7 +66,7 @@
 
 <p align="center">
   <a href="https://github.com/sohanasaha01?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-00A8E8?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories" />
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-B4A7D6?style=for-the-badge&logo=github&logoColor=2D1E40" alt="View All Repositories" />
   </a>
 </p>
 
