@@ -29,6 +29,7 @@
   <img src="https://img.shields.io/badge/SQL-6A4C93?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Tableau-9F86C0?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-B4A7D6?style=for-the-badge&logo=powerbi&logoColor=2D1E40" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-8E7CC3?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-B4A7D6?style=for-the-badge&logo=git&logoColor=2D1E40" />
   <img src="https://img.shields.io/badge/GitHub-6A4C93?style=for-the-badge&logo=github&logoColor=white" />
 </p>
