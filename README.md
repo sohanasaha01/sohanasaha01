@@ -2,6 +2,7 @@
 <p align="center">
   <img src="./Banner.png" alt="Pixel Art Coding Room" width="100%">
 </p>
+
 # Hi 👋, I'm Sohana Saha
 
 ### ✨ About Me
