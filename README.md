@@ -1,4 +1,4 @@
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8CCF2,50:B4A7D6,100:8E7CC3&height=200&section=header&text=Hi%20there,%20I'm%20Sohana!&fontSize=42&fontColor=2D1E40&animation=fadeIn&fontAlignY=38&desc=AI/ML%20%7C%20Computer%20Vision%20%7C%20Data%20Analytics%20%7C%20Java%20%26%20Python&descAlignY=58&descSize=18" width="100%"/>
 <p align="center">
   <img src="./Banner.png" alt="Pixel Art Coding Room" width="100%">
 </p>
@@ -16,20 +16,21 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sohanasaha01)
 
 ### 💻 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-0066CC?style=for-the-badge&logo=openai&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-B4A7D6?style=for-the-badge&logo=python&logoColor=2D1E40" />
+  <img src="https://img.shields.io/badge/Java-8E7CC3?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-9F86C0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-B4A7D6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-8E7CC3?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PyTorch-9F86C0?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-B4A7D6?style=for-the-badge&logo=opencv&logoColor=2D1E40" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-8E7CC3?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-6A4C93?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-9F86C0?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-B4A7D6?style=for-the-badge&logo=powerbi&logoColor=2D1E40" />
+  <img src="https://img.shields.io/badge/Git-B4A7D6?style=for-the-badge&logo=git&logoColor=2D1E40" />
+  <img src="https://img.shields.io/badge/GitHub-6A4C93?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ### 🏅 Certifications & Badges
 <p align="left">
@@ -71,8 +72,12 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohanasaha01&show_icons=true&theme=dark" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=sohanasaha01&theme=dark&timezone=Asia/Kolkata" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanasaha01&layout=compact&theme=dark" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sohanasaha01&show_icons=true&hide_border=true&bg_color=1E1A2B&title_color=D8CCF2&icon_color=B4A7D6&text_color=EAE4F7" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanasaha01&layout=compact&hide_border=true&bg_color=1E1A2B&title_color=D8CCF2&text_color=EAE4F7" alt="Top Languages" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=sohanasaha01&timezone=Asia/Kolkata&hide_border=true&background=1E1A2B&ring=B4A7D6&fire=D8CCF2&currStreakLabel=D8CCF2&sideLabels=EAE4F7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A697C4" alt="GitHub Streak" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E7CC3,50:B4A7D6,100:D8CCF2&height=120&section=footer" width="100%"/>
