@@ -1,3 +1,7 @@
+
+<p align="center">
+  <img src="./banner.png" alt="Pixel Art Coding Room" width="100%">
+</p>
 ## Hi there 👋
 
 <!--
