@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8CCF2,50:B4A7D6,100:8E7CC3&height=200&section=header&text=Hi%20there,%20I'm%20Sohana!&fontSize=42&fontColor=2D1E40&animation=fadeIn&fontAlignY=38&desc=AI/ML%20%7C%20Computer%20Vision%20%7C%20Data%20Analytics%20%7C%20Java%20%26%20Python&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8CCF2,50:B4A7D6,100:8E7CC3&height=200&section=header&text=Hi%20there,%20I'm%20Sohana!&fontSize=42&fontColor=2D1E40&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%7C%20Computer%20Vision%20%7C%20Data%20Analytics&descAlignY=58&descSize=18" width="100%"/>
 <p align="center">
   <img src="./Banner.png" alt="Pixel Art Coding Room" width="100%">
 </p>
